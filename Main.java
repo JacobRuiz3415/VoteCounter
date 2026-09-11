@@ -21,7 +21,7 @@ public class Main {
             while (sc.hasNext()) { 
                 int vote = Integer.parseInt(sc.next());
                 System.out.println(vote);
-                candidateList[vote-1] += 1;
+                candidateList[vote] += 1;
             }
             
         } catch (FileNotFoundException e) {
