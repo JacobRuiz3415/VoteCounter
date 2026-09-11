@@ -4,7 +4,13 @@ import java.util.Scanner;
 
 
 
+
 public class Main {
+    static void countVote(){
+        System.out.println("");
+    }
+
+    
     public static void main(String[] args){
         //cadidateList 4 candidate
         int[] candidateList = {0,0,0,0,0,0};
@@ -35,5 +41,9 @@ public class Main {
            System.out.println(candidateList[i]);
        }
 
+
+       
     }
+
+    
 }
