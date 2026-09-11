@@ -28,7 +28,7 @@ public class Main {
             System.out.println("votes file does not exist");
         }
 
-       // print list
+       // print vote list
        System.out.println(candidateList + " object address");
     
        for (int i = 0; i < candidateList.length; i++) {
