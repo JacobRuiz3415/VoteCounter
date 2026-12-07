@@ -10,6 +10,13 @@ public class Main {
         System.out.println("");
     }
 
+    static void printVoteList(int[] candidateList){
+        System.out.println(candidateList + ": object address");
+    
+       for (int i = 0; i < candidateList.length; i++) {
+           System.out.println(candidateList[i]);
+       }
+    }
     
     public static void main(String[] args){
         //cadidateList 4 candidate
@@ -35,7 +42,7 @@ public class Main {
         }
 
        // print vote list
-       System.out.println(candidateList + " object address");
+       System.out.println(candidateList + ": object address");
     
        for (int i = 0; i < candidateList.length; i++) {
            System.out.println(candidateList[i]);
