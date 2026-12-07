@@ -1,12 +1,12 @@
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
-
+import candidate;
 
 
 
 public class Main {
-    static void countVote(){
+    static void countVote(int cadidateList){
         System.out.println("");
     }
 
