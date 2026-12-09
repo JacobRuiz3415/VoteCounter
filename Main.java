@@ -6,8 +6,24 @@ import java.util.Scanner;
 
 
 public class Main {
-    static void countVote(int cadidateList){
+    static void countVote(int[] candidateList){
         System.out.println("");
+         try {
+            //create file 
+            File x = new File("votes");
+            Scanner sc = new Scanner(x);
+            System.out.println("votes file exists");
+
+            //read file line by line
+            while (sc.hasNext()) { 
+                int vote = Integer.parseInt(sc.next());
+                System.out.println(vote);
+                candidateList[vote] += 1;
+            }
+            
+        } catch (FileNotFoundException e) {
+            System.out.println("votes file does not exist");
+        }
     }
 
     static void printVoteList(int[] candidateList){
